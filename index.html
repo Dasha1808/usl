@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Услуги шиномонтажа | ШиноПрофи Красноярск — цены, акции, запись</title>
+  <meta name="description" content="Полный спектр услуг шиномонтажа в Красноярске: сезонная смена резины, балансировка, ремонт проколов, правка дисков, хранение шин. Акции и скидки.">
+  <meta name="theme-color" content="#0a0b10">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #010101;
+      color: #FFFFFF;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(20px);
+      background: rgba(1, 1, 1, 0.6);
+      border-bottom: 1px solid rgba(255, 59, 48, 0.25);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.4rem;
+      letter-spacing: -0.3px;
+    }
+
+    .logo-icon {
+      background: linear-gradient(135deg, #FF3B30, #FF6B4A);
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      font-weight: 800;
+      color: white;
+      font-size: 1.2rem;
+      box-shadow: 0 0 25px rgba(255, 59, 48, 0.5);
+    }
+
+    .logo-text {
+      background: linear-gradient(135deg, #FFFFFF, #FF3B30);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #E8E8E8;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: 0.2s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #FF3B30, #FF8A5C);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #FF3B30;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #FF3B30, #E62E24);
+      color: white;
+      border: none;
+      padding: 10px 28px;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 20px rgba(255, 59, 48, 0.4);
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(255, 59, 48, 0.6);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid rgba(255, 59, 48, 0.6);
+      padding: 10px 28px;
+      border-radius: 40px;
+      font-weight: 500;
+      color: #FF3B30;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 59, 48, 0.15);
+      border-color: #FF3B30;
+      transform: translateY(-2px);
+    }
+
+    /* Hero секция */
+    .page-hero {
+      padding: 60px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -20%;
+      width: 80%;
+      height: 140%;
+      background: radial-gradient(circle, rgba(255, 59, 48, 0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      background: rgba(255, 59, 48, 0.15);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 20px;
+      border-radius: 60px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #FF3B30;
+      margin-bottom: 24px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 59, 48, 0.3);
+    }
+
+    .page-hero h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #FFFFFF, #FFB8A8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .page-hero p {
+      font-size: 1.1rem;
+      color: #B0B0C0;
+      max-width: 700px;
+    }
+
+    /* Секция услуг */
+    .services-section {
+      padding: 40px 0 80px;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: #9A9AAC;
+      margin-bottom: 48px;
+    }
+
+    .service-card-large {
+      background: rgba(18, 20, 28, 0.5);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 59, 48, 0.2);
+      border-radius: 32px;
+      padding: 40px;
+      margin-bottom: 32px;
+      transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    }
+
+    .service-card-large:hover {
+      border-color: rgba(255, 59, 48, 0.5);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(255, 59, 48, 0.1);
+    }
+
+    .service-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .service-icon-large {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, rgba(255, 59, 48, 0.2), rgba(255, 59, 48, 0.05));
+      border-radius: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      color: #FF3B30;
+      border: 1px solid rgba(255, 59, 48, 0.3);
+    }
+
+    .service-info {
+      flex: 1;
+    }
+
+    .service-info h2 {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: #B0B0C0;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin: 24px 0;
+      padding: 20px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 16px;
+      transition: all 0.2s ease;
+    }
+
+    .price-item:hover {
+      background: rgba(255, 59, 48, 0.08);
+      transform: translateX(5px);
+    }
+
+    .price-name {
+      font-weight: 500;
+    }
+
+    .price-value {
+      font-weight: 700;
+      color: #FF3B30;
+      font-size: 1.1rem;
+    }
+
+    .service-actions {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+
+    /* Акции */
+    .promo-section {
+      padding: 60px 0;
+      background: linear-gradient(135deg, rgba(255, 59, 48, 0.05), transparent);
+      border-radius: 48px;
+      margin: 40px 0;
+    }
+
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      margin-top: 40px;
+    }
+
+    .promo-card {
+      background: rgba(18, 20, 28, 0.6);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 59, 48, 0.25);
+      border-radius: 28px;
+      padding: 28px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .promo-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(255, 59, 48, 0.6);
+    }
+
+    .promo-icon {
+      font-size: 2.5rem;
+      color: #FF3B30;
+      margin-bottom: 20px;
+    }
+
+    .promo-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .promo-price {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #FF3B30;
+      margin: 16px 0;
+    }
+
+    .promo-old-price {
+      font-size: 1rem;
+      text-decoration: line-through;
+      color: #8A8A9A;
+      margin-left: 12px;
+    }
+
+    /* Таблица цен */
+    .price-table-section {
+      margin: 60px 0;
+    }
+
+    .price-table {
+      background: rgba(18, 20, 28, 0.4);
+      backdrop-filter: blur(12px);
+      border-radius: 32px;
+      border: 1px solid rgba(255, 59, 48, 0.2);
+      overflow: hidden;
+    }
+
+    .price-table table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .price-table th,
+    .price-table td {
+      padding: 18px 24px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .price-table th {
+      background: rgba(255, 59, 48, 0.1);
+      font-weight: 600;
+      color: #FF3B30;
+    }
+
+    .price-table tr:hover {
+      background: rgba(255, 59, 48, 0.05);
+    }
+
+    .price-table td:last-child {
+      font-weight: 700;
+      color: #FF3B30;
+    }
+
+    /* Форма записи */
+    .booking-block {
+      background: linear-gradient(135deg, rgba(25, 27, 37, 0.95), rgba(10, 11, 16, 0.95));
+      border-radius: 48px;
+      padding: 48px;
+      margin: 60px 0;
+      border: 1px solid rgba(255, 59, 48, 0.3);
+      text-align: center;
+    }
+
+    .booking-form-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      margin-top: 32px;
+    }
+
+    .booking-form-inline input,
+    .booking-form-inline select {
+      padding: 14px 24px;
+      border-radius: 60px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      font-size: 1rem;
+      min-width: 200px;
+    }
+
+    .booking-form-inline input:focus,
+    .booking-form-inline select:focus {
+      outline: none;
+      border-color: #FF3B30;
+    }
+
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+      margin: 40px 0;
+    }
+
+    .faq-item {
+      background: rgba(18, 20, 28, 0.4);
+      backdrop-filter: blur(8px);
+      border-radius: 24px;
+      padding: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .faq-item:hover {
+      border-color: rgba(255, 59, 48, 0.4);
+    }
+
+    .faq-question {
+      font-weight: 600;
+      font-size: 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-answer {
+      margin-top: 16px;
+      color: #B0B0C0;
+      display: none;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(255, 59, 48, 0.2);
+      margin-top: 80px;
+      padding: 48px 0 32px;
+      background: #010101;
+    }
+
+    .toast-msg {
+      visibility: hidden;
+      min-width: 280px;
+      background: linear-gradient(135deg, #1e2f3a, #0f1a22);
+      color: #fff;
+      text-align: center;
+      border-radius: 60px;
+      padding: 14px 24px;
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      z-index: 1000;
+      font-weight: 500;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 59, 48, 0.3);
+    }
+
+    .toast-msg.show {
+      visibility: visible;
+      opacity: 1;
+      transform: translateX(-50%) translateY(-10px);
+    }
+
+    @media (max-width: 900px) {
+      .page-hero h1 {
+        font-size: 2.2rem;
+      }
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: block;
+      }
+      .service-header {
+        flex-direction: column;
+      }
+      .booking-block {
+        padding: 32px 24px;
+      }
+      .booking-form-inline {
+        flex-direction: column;
+      }
+      .booking-form-inline input,
+      .booking-form-inline select,
+      .booking-form-inline button {
+        width: 100%;
+      }
+    }
+
+    .mobile-menu-btn {
+      background: rgba(255, 59, 48, 0.2);
+      border: 1px solid rgba(255, 59, 48, 0.3);
+      color: white;
+      font-size: 1.6rem;
+      cursor: pointer;
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(1, 1, 1, 0.98);
+      backdrop-filter: blur(20px);
+      z-index: 200;
+      padding: 32px;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer a {
+      display: block;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255, 59, 48, 0.1);
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .drawer a:hover {
+      color: #FF3B30;
+      padding-left: 12px;
+    }
+
+    .city-tag {
+      background: rgba(255, 59, 48, 0.2);
+      padding: 4px 14px;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #FF3B30, #FF8A5C);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+<div id="toast" class="toast-msg">✅ Заявка отправлена! Свяжемся с вами.</div>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon"><i class="fas fa-car-side"></i></div>
+      <span class="logo-text">ШиноПрофи</span>
+    </div>
+    <div class="nav-links">
+      <a href="#">Главная</a>
+      <a href="#" class="active">Услуги</a>
+      <a href="#">Цены</a>
+      <a href="#">Контакты</a>
+      <a href="tel:+74951234567" class="btn-primary"><i class="fas fa-phone-alt"></i> +7 (495) 123-45-67</a>
+    </div>
+    <button class="mobile-menu-btn" id="menuToggle"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="mobileDrawer">
+  <button id="closeDrawer" style="background:none; border:none; color:white; font-size:1.8rem; float:right; cursor:pointer;"><i class="fas fa-times"></i></button>
+  <div style="margin-top: 80px;">
+    <a href="#">Главная</a>
+    <a href="#">Услуги</a>
+    <a href="#">Цены</a>
+    <a href="#">Контакты</a>
+    <a href="tel:+74951234567" style="color:#FF3B30;">+7 (495) 123-45-67</a>
+  </div>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="hero-badge"><i class="fas fa-wrench"></i> Полный спектр услуг</div>
+      <h1>Профессиональный <span class="gradient-text">шиномонтаж</span><br>в Красноярске</h1>
+      <p>Современное оборудование, опытные мастера и гарантия качества на все виды работ. Запишитесь онлайн и получите скидку 10%.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Основные услуги -->
+    <div class="services-section">
+      <!-- Услуга 1: Сезонная смена шин -->
+      <div class="service-card-large" id="seasonal">
+        <div class="service-header">
+          <div class="service-icon-large"><i class="fas fa-exchange-alt"></i></div>
+          <div class="service-info">
+            <h2>Сезонная смена шин</h2>
+            <p class="service-desc">Быстрая и качественная замена резины с учетом всех рекомендаций производителя. Используем современные шиномонтажные станки, исключающие повреждение дисков.</p>
+          </div>
+        </div>
+        <div class="price-grid">
+          <div class="price-item"><span class="price-name">Легковые автомобили (R13-R16)</span><span class="price-value">от 1 500 ₽</span></div>
+          <div class="price-item"><span class="price-name">Внедорожники / кроссоверы (R17-R19)</span><span class="price-value">от 2 200 ₽</span></div>
+          <div class="price-item"><span class="price-name">Микроавтобусы (R15-R17)</span><span class="price-value">от 2 500 ₽</span></div>
+          <div class="price-item"><span class="price-name">Внедорожники (R20-R22)</span><span class="price-value">от 3 500 ₽</span></div>
+        </div>
+        <div class="service-actions">
+          <button class="btn-primary" onclick="scrollToBooking('Сезонная смена шин')"><i class="fas fa-calendar-check"></i> Записаться</button>
+          <span class="city-tag"><i class="fas fa-clock"></i> Время: 30-60 мин</span>
+          <span class="city-tag"><i class="fas fa-shield-alt"></i> Гарантия 6 мес</span>
+        </div>
+      </div>
+
+      <!-- Услуга 2: Компьютерная балансировка -->
+      <div class="service-card-large" id="balancing">
+        <div class="service-header">
+          <div class="service-icon-large"><i class="fas fa-balance-scale"></i></div>
+          <div class="service-info">
+            <h2>Компьютерная балансировка колес</h2>
+            <p class="service-desc">Точная балансировка на высокоточном оборудовании Hofmann. Устраняем вибрацию, продлеваем срок службы подвески и шин.</p>
+          </div>
+        </div>
+        <div class="price-grid">
+          <div class="price-item"><span class="price-name">Стальные диски (R13-R16)</span><span class="price-value">300 ₽/колесо</span></div>
+          <div class="price-item"><span class="price-name">Литые диски (R13-R16)</span><span class="price-value">350 ₽/колесо</span></div>
+          <div class="price-item"><span class="price-name">Диски R17-R19</span><span class="price-value">450 ₽/колесо</span></div>
+          <div class="price-item"><span class="price-name">Диски R20 и выше</span><span class="price-value">600 ₽/колесо</span></div>
+        </div>
+        <div class="service-actions">
+          <button class="btn-primary" onclick="scrollToBooking('Компьютерная балансировка')"><i class="fas fa-calendar-check"></i> Записаться</button>
+          <span class="city-tag"><i class="fas fa-chart-line"></i> Снижение вибрации до 98%</span>
+        </div>
+      </div>
+
+      <!-- Услуга 3: Ремонт проколов и шин -->
+      <div class="service-card-large" id="repair">
+        <div class="service-header">
+          <div class="service-icon-large"><i class="fas fa-car-battery"></i></div>
+          <div class="service-info">
+            <h2>Ремонт проколов и шин</h2>
+            <p class="service-desc">Качественный ремонт любой сложности: жгут, грибок, вулканизация. Восстанавливаем боковые порезы и грыжи (по согласованию).</p>
+          </div>
+        </div>
+        <div class="price-grid">
+          <div class="price-item"><span class="price-name">Ремонт жгутом (прокол протектора)</span><span class="price-value">от 500 ₽</span></div>
+          <div class="price-item"><span class="price-name">Ремонт грибком / латкой</span><span class="price-value">от 800 ₽</span></div>
+          <div class="price-item"><span class="price-name">Ремонт бокового пореза</span><span class="price-value">от 1 500 ₽</span></div>
+          <div class="price-item"><span class="price-name">Вулканизация (сложный случай)</span><span class="price-value">от 2 000 ₽</span></div>
+        </div>
+        <div class="service-actions">
+          <button class="btn-primary" onclick="scrollToBooking('Ремонт проколов')"><i class="fas fa-calendar-check"></i> Записаться</button>
+          <span class="city-tag"><i class="fas fa-clock"></i> Выезд 24/7</span>
+        </div>
+      </div>
+
+      <!-- Услуга 4: Правка дисков -->
+      <div class="service-card-large" id="disk-repair">
+        <div class="service-header">
+          <div class="service-icon-large"><i class="fas fa-cog"></i></div>
+          <div class="service-info">
+            <h2>Правка и восстановление дисков</h2>
+            <p class="service-desc">Восстановление геометрии литых и стальных дисков. Устраняем вмятины, сколы, биение. Работаем на специализированном стенде.</p>
+          </div>
+        </div>
+        <div class="price-grid">
+          <div class="price-item"><span class="price-name">Правка стального диска (R13-R16)</span><span class="price-value">от 900 ₽</span></div>
+          <div class="price-item"><span class="price-name">Правка литого диска (R13-R16)</span><span class="price-value">от 1 500 ₽</span></div>
+          <div class="price-item"><span class="price-name">Правка дисков R17-R19</span><span class="price-value">от 2 000 ₽</span></div>
+          <div class="price-item"><span class="price-name">Рихтовка + покраска диска</span><span class="price-value">от 3 500 ₽</span></div>
+        </div>
+        <div class="service-actions">
+          <button class="btn-primary" onclick="scrollToBooking('Правка дисков')"><i class="fas fa-calendar-check"></i> Записаться</button>
+          <span class="city-tag"><i class="fas fa-check-circle"></i> Восстановление до 100%</span>
+        </div>
+      </div>
+
+      <!-- Услуга 5: Хранение шин -->
+      <div class="service-card-large" id="storage">
+        <div class="service-header">
+          <div class="service-icon-large"><i class="fas fa-warehouse"></i></div>
+          <div class="service-info">
+            <h2>Сезонное хранение шин</h2>
+            <p class="service-desc">Надежное хранение ваших шин в сухом отапливаемом складе. Маркировка, фотофиксация, страховка. Бесплатная доставка по городу.</p>
+          </div>
+        </div>
+        <div class="price-grid">
+          <div class="price-item"><span class="price-name">Хранение комплекта шин (на дисках)</span><span class="price-value">2 500 ₽/сезон</span></div>
+          <div class="price-item"><span class="price-name">Хранение комплекта шин (без дисков)</span><span class="price-value">3 000 ₽/сезон</span></div>
+          <div class="price-item"><span class="price-name">Доп. комплект (второй авто)</span><span class="price-value">2 000 ₽/сезон</span></div>
+        </div>
+        <div class="service-actions">
+          <button class="btn-primary" onclick="scrollToBooking('Хранение шин')"><i class="fas fa-calendar-check"></i> Забронировать место</button>
+          <span class="city-tag"><i class="fas fa-temperature-low"></i> Температурный контроль</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Акции и спецпредложения -->
+    <div class="promo-section">
+      <div class="hero-badge" style="margin-bottom: 16px;"><i class="fas fa-gift"></i> Акции месяца</div>
+      <h2 class="section-title">Специальные <span class="gradient-text">предложения</span></h2>
+      <p class="section-sub">Успейте записаться по выгодным ценам</p>
+      <div class="promo-grid">
+        <div class="promo-card">
+          <div class="promo-icon"><i class="fas fa-calendar-alt"></i></div>
+          <h3>Комплексная смена</h3>
+          <p>Сезонная смена + балансировка + мойка колес</p>
+          <div class="promo-price">2 900 ₽ <span class="promo-old-price">4 200 ₽</span></div>
+          <span class="city-tag">Экономия 1 300 ₽</span>
+        </div>
+        <div class="promo-card">
+          <div class="promo-icon"><i class="fas fa-tire"></i></div>
+          <h3>Комплект "Все включено"</h3>
+          <p>Смена 4 колес + балансировка + хранение (1 сезон)</p>
+          <div class="promo-price">4 990 ₽ <span class="promo-old-price">6 500 ₽</span></div>
+          <span class="city-tag">Бесплатное хранение</span>
+        </div>
+        <div class="promo-card">
+          <div class="promo-icon"><i class="fas fa-users"></i></div>
+          <h3>Семейный тариф</h3>
+          <p>Смена на 2 автомобилях — скидка 15% на весь комплекс</p>
+          <div class="promo-price">-15%</div>
+          <span class="city-tag">Для владельцев двух авто</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Полный прайс-лист -->
+    <div class="price-table-section">
+      <div class="hero-badge" style="margin-bottom: 16px;"><i class="fas fa-file-invoice"></i> Полный прайс-лист</div>
+      <h2 class="section-title">Стоимость <span class="gradient-text">услуг</span></h2>
+      <div class="price-table">
+        <table>
+          <thead>
+            <tr><th>Услуга</th><th>Диаметр / Тип</th><th>Цена</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Снятие/установка колеса</td><td>Легковые R13-R16</td><td>300 ₽</td></tr>
+            <tr><td>Снятие/установка колеса</td><td>Внедорожники R17-R19</td><td>400 ₽</td></tr>
+            <tr><td>Снятие/установка колеса</td><td>R20 и выше</td><td>550 ₽</td></tr>
+            <tr><td>Балансировка колеса</td><td>R13-R16 (сталь/литой)</td><td>300-350 ₽</td></tr>
+            <tr><td>Балансировка колеса</td><td>R17-R19</td><td>450 ₽</td></tr>
+            <tr><td>Ремонт прокола (жгут)</td><td>Любой диаметр</td><td>500 ₽</td></tr>
+            <tr><td>Ремонт прокола (латкой)</td><td>Любой диаметр</td><td>800-1 200 ₽</td></tr>
+            <tr><td>Правка стального диска</td><td>R13-R16</td><td>900 ₽</td></tr>
+            <tr><td>Правка литого диска</td><td>R13-R16</td><td>1 500 ₽</td></tr>
+            <tr><td>Шиномонтаж + балансировка (комплект 4 шт)</td><td>R13-R16</td><td>1 900 ₽</td></tr>
+            <tr><td>Шиномонтаж + балансировка (комплект 4 шт)</td><td>R17-R19</td><td>2 500 ₽</td></tr>
+            <tr><td>Выездной шиномонтаж</td><td>Любой диаметр</td><td>от 3 000 ₽</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Блок записи -->
+    <div class="booking-block" id="booking">
+      <h2 style="font-size: 2rem; margin-bottom: 16px;">Запишитесь <span class="gradient-text">онлайн</span></h2>
+      <p style="color: #B0B0C0; margin-bottom: 24px;">Оставьте заявку, и мы перезвоним для подтверждения времени</p>
+      <form id="serviceBookingForm" class="booking-form-inline">
+        <input type="text" id="bookingName" placeholder="Ваше имя" required>
+        <input type="tel" id="bookingPhone" placeholder="Номер телефона" required>
+        <select id="bookingService">
+          <option value="Сезонная смена шин">Сезонная смена шин</option>
+          <option value="Компьютерная балансировка">Компьютерная балансировка</option>
+          <option value="Ремонт проколов">Ремонт проколов</option>
+          <option value="Правка дисков">Правка дисков</option>
+          <option value="Хранение шин">Хранение шин</option>
+          <option value="Комплексное обслуживание">Комплексное обслуживание</option>
+        </select>
+        <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Отправить</button>
+      </form>
+      <p class="small-note" style="margin-top: 20px; font-size: 0.75rem;">*Нажимая кнопку, вы соглашаетесь с условиями обработки данных</p>
+    </div>
+
+    <!-- FAQ -->
+    <div style="margin: 60px 0 40px;">
+      <div class="hero-badge"><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</div>
+      <h2 class="section-title">Ответы на <span class="gradient-text">вопросы</span></h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <div class="faq-question">Сколько времени занимает смена резины? <i class="fas fa-chevron-down"></i></div>
+          <div class="faq-answer">Стандартная смена комплекта из 4 колес занимает 30-45 минут в зависимости от диаметра дисков и сложности.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Нужно ли предварительно записываться? <i class="fas fa-chevron-down"></i></div>
+          <div class="faq-answer">Рекомендуем записываться заранее, особенно в сезон (октябрь-ноябрь и март-апрель). Это гарантирует отсутствие очередей.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Предоставляете ли вы гарантию на работы? <i class="fas fa-chevron-down"></i></div>
+          <div class="faq-answer">Да, на все виды работ мы даем гарантию 6 месяцев. На балансировку — 30 дней или 5 000 км пробега.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Работаете ли вы с бескамерными шинами? <i class="fas fa-chevron-down"></i></div>
+          <div class="faq-answer">Да, все наши мастера имеют опыт работы с бескамерными шинами любой сложности, включая низкопрофильные.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
+      <div><strong style="font-size: 1.3rem;">ШиноПрофи</strong><p style="margin-top: 12px; color:#9A9AAC;">Профессиональный шиномонтаж в Красноярске</p></div>
+      <div><strong>Услуги</strong><p><a href="#seasonal" style="color:#FF3B30; text-decoration: none;">Сезонная смена</a></p><p><a href="#balancing" style="color:#FF3B30; text-decoration: none;">Балансировка</a></p><p><a href="#repair" style="color:#FF3B30; text-decoration: none;">Ремонт шин</a></p></div>
+      <div><strong>Контакты</strong><p><i class="fas fa-phone-alt"></i> +7 (495) 123-45-67</p><p><i class="fab fa-telegram"></i> @shinoprofi</p><p><i class="fas fa-map-marker-alt"></i> Красноярск, ул. Автомобильная, 15</p></div>
+    </div>
+    <div style="border-top: 1px solid rgba(255,59,48,0.2); margin-top: 48px; padding-top: 24px; text-align: center; font-size: 0.8rem; color:#7A7A8A;">© 2026 ШиноПрофи. Все права защищены.</div>
+  </div>
+</footer>
+
+<script>
+  // Мобильное меню
+  const menuBtn = document.getElementById('menuToggle');
+  const drawer = document.getElementById('mobileDrawer');
+  const closeDrawer = document.getElementById('closeDrawer');
+  if(menuBtn) {
+    menuBtn.onclick = () => drawer.classList.add('open');
+    if(closeDrawer) closeDrawer.onclick = () => drawer.classList.remove('open');
+  }
+
+  // Закрытие меню при клике на ссылку
+  document.querySelectorAll('.drawer a').forEach(link => {
+    link.addEventListener('click', () => drawer.classList.remove('open'));
+  });
+
+  // FAQ аккордеон
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-question');
+    if(q) {
+      q.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    }
+  });
+
+  // Скролл к форме записи с предвыбранной услугой
+  window.scrollToBooking = function(service) {
+    const bookingSelect = document.getElementById('bookingService');
+    if(bookingSelect) {
+      for(let i = 0; i < bookingSelect.options.length; i++) {
+        if(bookingSelect.options[i].value === service || bookingSelect.options[i].text.includes(service.split(' ')[0])) {
+          bookingSelect.selectedIndex = i;
+          break;
+        }
+      }
+    }
+    const bookingBlock = document.getElementById('booking');
+    if(bookingBlock) {
+      bookingBlock.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  // Обработка формы записи
+  const bookingForm = document.getElementById('serviceBookingForm');
+  const toast = document.getElementById('toast');
+
+  function showToast(message) {
+    toast.textContent = message || "✅ Заявка отправлена! Свяжемся с вами.";
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 3500);
+  }
+
+  if(bookingForm) {
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('bookingName').value.trim();
+      const phone = document.getElementById('bookingPhone').value.trim();
+      const service = document.getElementById('bookingService').value;
+
+      if(!name) return showToast("⚠️ Пожалуйста, укажите имя");
+      if(!phone) return showToast("⚠️ Введите номер телефона");
+
+      console.log(`Заявка: ${name}, ${phone}, ${service}`);
+      showToast(`✅ Спасибо, ${name}! Мы свяжемся с вами по поводу "${service}"`);
+      
+      document.getElementById('bookingName').value = '';
+      document.getElementById('bookingPhone').value = '';
+    });
+  }
+
+  // Плавный скролл для якорей
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if(href === "#" || href === "") return;
+      const target = document.querySelector(href);
+      if(target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
